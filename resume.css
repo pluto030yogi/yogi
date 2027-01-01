@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e8eae8;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    color: #333;
+}
+
+.resume {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 20px auto;
+    padding: 15mm;
+    box-sizing: border-box;
+    background: white;
+}
+
+header {
+    background: #163b50;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header h3 {
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+header p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+section {
+    margin-top: 25px;
+}
+
+section h2 {
+    color: #163b50;
+    font-size: 20px;
+    border-bottom: 2px solid #163b50;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+section p {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+.item h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.item h4 {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.item h4 span {
+    font-weight: normal;
+}
+.item h3 {
+    color: #163b50;
+    margin-bottom: 8px;
+}
+
+.item h4 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.item p,
+.item li {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.tools {
+    margin-top: 12px;
+    font-weight: normal;
+}
+.item ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.item li {
+    font-size: 14px;
+    color: #333;
+}
+
+.language-section {
+    margin-top: 25px;
+}
+
+.language-section h2 {
+    color: #163b50;
+    border-bottom: 2px solid #163b50;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+.language-box {
+    display: flex;
+    gap: 30px;
+}
+
+.language {
+    border-left: 1px solid #163b50;
+    padding: 5px 15px;
+}
+
+.language h4 {
+    font-size: 15px;
+    color: #163b50;
+}
+
+.language p {
+    font-size: 13px;
+    color: #666;
+    margin-top: 5px;
+}
+
+ul {
+    padding-left: 25px;
+    line-height: 1.8;
+}
+
+/* footer {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+} */
+.font{
+    color: #e0d8d8;
+}
+.item h3{
+    color: rgb(35, 32, 32);
+}
+h3 i {
+    color: #dacda4;
+    margin-right: 2.5px;
+    font-size: 20px;
+}
